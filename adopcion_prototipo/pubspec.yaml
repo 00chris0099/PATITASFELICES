@@ -1,0 +1,46 @@
+name: adopcion_prototipo
+description: "Aplicación de adopción de mascotas."
+
+# Evita publicar este paquete en pub.dev
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  # Rango de SDK que estás usando
+  sdk: '>=3.0.0 <4.0.0' 
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Dependencias de Interfaz de Usuario
+  cupertino_icons: ^1.0.8
+
+  # --- Dependencias de Firebase ---
+  firebase_core: ^2.27.1
+  firebase_auth: ^4.18.1
+  cloud_firestore: ^4.16.1
+  google_sign_in: ^6.2.1
+  google_generative_ai: ^0.4.7
+  # --- Dependencias para Automatización de Modelos (json_serializable) ---
+  json_annotation: ^4.8.1
+  provider: ^6.1.1 # Necesario para la gestión de estado que implementamos en main.dart
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  
+  # --- Dependencias para Generación de Código (IMPORTANTE) ---
+  build_runner: ^2.4.8 # Actualización a la última versión estable
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+
+  # 🛑 ESTO ES LO CRÍTICO: SOLO DOS ESPACIOS 🛑
+  assets: 
+    - assets/
+    - assets/images/

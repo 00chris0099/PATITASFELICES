@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "160440149223",
+    "project_id": "dogmeet-77783",
+    "storage_bucket": "dogmeet-77783.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:160440149223:android:5e1e35de4295108e62ae42",
+        "android_client_info": {
+          "package_name": "com.example.adopcion_prototipo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwKO63pS8hgSQS61yT-S9JoiVK-fpH2xA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
